@@ -1,0 +1,17 @@
+Name: Anjali
+
+Skills:
+Java, HTML, CSS, JavaScript
+
+Experience:
+
+* Developed web applications using HTML, CSS, and JavaScript
+* Worked on frontend development
+
+Projects:
+
+* Portfolio Website
+* E-commerce Frontend UI
+
+Education:
+B.Tech in Information Technology

@@ -1,0 +1,23 @@
+We are looking for a skilled Python Developer with strong knowledge in Machine Learning and Data Science.
+
+Requirements:
+
+* Proficiency in Python programming
+* Experience with Machine Learning and Deep Learning
+* Knowledge of Natural Language Processing (NLP)
+* Familiarity with TensorFlow or PyTorch
+* Experience working with data analysis and data preprocessing
+* Knowledge of Git version control
+
+Responsibilities:
+
+* Build and deploy machine learning models
+* Analyze large datasets to extract insights
+* Work on NLP-based applications
+* Collaborate with development teams
+
+Preferred Skills:
+
+* Experience in AI projects
+* Strong problem-solving skills
+* Good communication skills

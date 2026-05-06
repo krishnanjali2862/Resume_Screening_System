@@ -1,0 +1,17 @@
+Name: Krishna
+
+Skills:
+Python, Data Analysis, SQL, Machine Learning
+
+Experience:
+
+* Worked on data cleaning and visualization
+* Built simple machine learning models using Python
+
+Projects:
+
+* Sales Data Analysis Project
+* Basic Prediction Model
+
+Education:
+B.Sc in Data Science
