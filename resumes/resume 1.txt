@@ -1,4 +1,4 @@
-Name: Krishnanjali
+Somasekhar
 
 Skills:
 Python, Machine Learning, Deep Learning, NLP, TensorFlow, Data Analysis, Git

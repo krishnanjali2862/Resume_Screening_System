@@ -1,4 +1,4 @@
-Name: Krishna
+Hemavathi
 
 Skills:
 Python, Data Analysis, SQL, Machine Learning

@@ -1,4 +1,4 @@
-Name: Anjali
+Krishnanjali
 
 Skills:
 Java, HTML, CSS, JavaScript
